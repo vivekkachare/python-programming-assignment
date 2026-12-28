@@ -6,7 +6,7 @@ def Binary(num):
     while(num >0):
         
         remainder = num % 2
-        binary = binary + remainder * (108 ** position)
+        binary = binary + remainder * (10 ** position)
         num = num // 2
         position += 1
         
